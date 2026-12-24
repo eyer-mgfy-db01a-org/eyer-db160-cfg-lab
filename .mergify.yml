@@ -2,7 +2,7 @@ queue_rules:
   - name: db160live
     queue_conditions:
       - base=trunk
-      - label=db160-live-a
+      - label=db160-live-b
     merge_conditions:
       - "check-success=db160-gate"
   - name: db160tight
