@@ -12,12 +12,6 @@ queue_rules:
       - label=db160-impossible
     merge_conditions:
       - "check-success=db160-gate"
-  - name: db160del
-    queue_conditions:
-      - base=trunk
-      - label=db160-del
-    merge_conditions:
-      - "check-success=db160-gate"
   - name: db160rename
     queue_conditions:
       - base=trunk
