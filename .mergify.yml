@@ -1,0 +1,32 @@
+queue_rules:
+  - name: db160live
+    queue_conditions:
+      - base=trunk
+      - label=db160-live-a
+    merge_conditions:
+      - "check-success=db160-gate"
+  - name: db160tight
+    queue_conditions:
+      - base=trunk
+      - label=db160-tight
+    merge_conditions:
+      - "check-success=db160-gate"
+  - name: db160del
+    queue_conditions:
+      - base=trunk
+      - label=db160-del
+    merge_conditions:
+      - "check-success=db160-gate"
+  - name: db160rename
+    queue_conditions:
+      - base=trunk
+      - label=db160-rename
+    merge_conditions:
+      - "check-success=db160-gate"
+  - name: db160chk
+    queue_conditions:
+      - base=trunk
+      - label=db160-chk
+      - "check-success=db160-entrychk"
+    merge_conditions:
+      - "check-success=db160-gate"
